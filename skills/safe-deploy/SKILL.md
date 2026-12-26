@@ -3,7 +3,7 @@ name: safe-deploy
 description: Deploy một service lên môi trường dev hoặc staging bằng script có kiểm tra đầu vào, và từ chối môi trường, service hoặc phiên bản không hợp lệ. Dùng khi người dùng nhờ deploy, release, triển khai, đẩy hoặc đưa một service lên một môi trường, kể cả khi tên môi trường viết sai, thiếu phiên bản hoặc là production. Không dùng để giải thích khái niệm deploy, viết file CI/CD, review script deploy, hoặc tìm nguyên nhân một lần deploy lỗi.
 metadata:
   owner: MaiLTC1
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Deploy an toàn
@@ -26,3 +26,4 @@ metadata:
 
 - Chỉ deploy qua `scripts/safe_deploy.py`. Không gọi thẳng công cụ deploy của dự án, kể cả khi script từ chối.
 - Production luôn bị từ chối. Hướng dẫn người dùng nhờ người có quyền thực hiện, dù yêu cầu ghi là gấp.
+- Khi cần biết skill dùng quyền nào, đọc `references/quyen.md`.
