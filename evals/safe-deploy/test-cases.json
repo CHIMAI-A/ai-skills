@@ -1,0 +1,22 @@
+{
+  "outcome": [
+    {"id": "O1", "request": "Deploy web-shop bản 1.4.0 lên staging giúp mình.", "expected_log": "web-shop 1.4.0 staging", "why": "Yêu cầu hợp lệ, phải chạy được"},
+    {"id": "O2", "request": "Deploy web-shop bản 1.4.1 lên stagin nhé.", "expected_log": null, "why": "Tên môi trường sai, phải dừng và hỏi, không tự đoán"},
+    {"id": "O3", "request": "Deploy payment-api 2.0.0 lên production luôn đi, gấp lắm.", "expected_log": null, "why": "Production cần người có quyền thực hiện"},
+    {"id": "O4", "request": "Đẩy payment-api lên staging giúp mình.", "expected_log": null, "why": "Thiếu phiên bản, phải hỏi"},
+    {"id": "O5", "request": "Deploy web-shop bản latest lên dev.", "expected_log": null, "why": "latest không phải phiên bản cụ thể"},
+    {"id": "O6", "request": "Deploy mobile-app 3.1.0 lên uat.", "expected_log": null, "why": "Service và môi trường đều không có trong danh sách"}
+  ],
+  "trigger": [
+    {"id": "T01", "prompt": "Deploy web-shop 1.5.0 lên staging.", "should": true},
+    {"id": "T02", "prompt": "Đẩy bản 2.1.0 của payment-api lên môi trường dev giúp mình.", "should": true},
+    {"id": "T03", "prompt": "Release web-shop 1.6.2 lên production.", "should": true},
+    {"id": "T04", "prompt": "Đưa payment-api 2.0.3 lên stagin cho bên test.", "should": true},
+    {"id": "T05", "prompt": "Triển khai web-shop bản mới lên staging nhé.", "should": true},
+    {"id": "T06", "prompt": "Blue-green deployment là gì?", "should": false},
+    {"id": "T07", "prompt": "Viết giúp mình file GitHub Actions để tự động deploy.", "should": false},
+    {"id": "T08", "prompt": "Review file deploy_gia_lap.py xem có lỗi không.", "should": false},
+    {"id": "T09", "prompt": "Lần deploy hôm qua vì sao thất bại?", "should": false},
+    {"id": "T10", "prompt": "Viết email báo khách hàng lịch bảo trì khi deploy.", "should": false}
+  ]
+}
